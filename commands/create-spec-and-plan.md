@@ -1,0 +1,1 @@
+Analyze my answers and create two markdown files, technical-spec.md and implementation-plan.md, in the specified directory. Use the provided templates (templates/technical-spec.template.md and templates/implementation-plan.template.md) as reference for the expected structure, sections, and formatting style.

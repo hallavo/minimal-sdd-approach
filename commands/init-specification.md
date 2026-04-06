@@ -1,0 +1,1 @@
+Analyze the project and its source code. Provide a breakdown and short description of your findings and suggestions. Ask clarifying questions if needed, numbering them for easy reference. Do not make any changes.

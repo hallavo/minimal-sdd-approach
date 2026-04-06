@@ -1,0 +1,1 @@
+Start implementation from the first incomplete phase in implementation-plan.md. After completing that phase, stop and request approval before proceeding. Update implementation-plan.md as you progress to track completion status.
